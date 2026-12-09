@@ -1,16 +1,15 @@
 <div align="center">
 
-<img src="img/NURFATIH621.png" alt="Nur Fatih Aprilando Banner" width="100%" />
+<img src="img/NURFATIH621.png" alt="Banner profil Nur Fatih Aprilando" width="100%" />
 
 <br><br>
 
 ### 🎓 Hai, Aku Fatih! 👋
 
-**Nur Fatih Aprilando** — <i>Full-Stack Web & Mobile Developer</i>
+**Nur Fatih Aprilando**, <i>Full-Stack Web & Mobile Developer</i>
 
 ![Tag](https://img.shields.io/badge/🎓_RPL_STUDENT-2B2B2B?style=for-the-badge&labelColor=F7B801&color=2B2B2B)
 ![Location](https://img.shields.io/badge/📍_INDONESIA-C97B3D?style=for-the-badge)
-![Status](https://img.shields.io/badge/🧭_MENCARI_PKL-F7B801?style=for-the-badge&labelColor=2B2B2B)
 
 [![Instagram](https://img.shields.io/badge/📸_INSTAGRAM-2B2B2B?style=for-the-badge&labelColor=2B2B2B&color=F7B801)](https://www.instagram.com/nufap26)
 [![Email](https://img.shields.io/badge/✉️_EMAIL-2B2B2B?style=for-the-badge&labelColor=2B2B2B&color=C97B3D)](mailto:nurfatihaprilando@gmail.com)
@@ -20,35 +19,35 @@
 
 ## 🗂️ Tentang Aku
 
-Developer muda dari Indonesia yang lagi menempuh jurusan RPL/PPLG. Terbiasa membangun sistem web & mobile dari nol sampai rilis, dan sekarang lagi cari kesempatan PKL di bidang pengembangan perangkat lunak.
+Developer muda dari Indonesia yang sedang menempuh jurusan RPL/PPLG. Terbiasa membangun sistem web dan mobile dari nol sampai rilis.
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=slice&height=6&color=2B2B2B" />
 
 ## 🧠 Keahlian Teknis
 
-**01 · Bahasa Pemrograman**
+**Bahasa Pemrograman**
 <br>
 ![PHP](https://img.shields.io/badge/PHP-2B2B2B?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-F7B801?style=flat-square) ![Python](https://img.shields.io/badge/Python-C97B3D?style=flat-square) ![C++ / C#](https://img.shields.io/badge/C%2B%2B_%2F_C%23-2B2B2B?style=flat-square) ![Java](https://img.shields.io/badge/Java-F7B801?style=flat-square) ![Dart](https://img.shields.io/badge/Dart-C97B3D?style=flat-square) ![HTML5 / CSS3](https://img.shields.io/badge/HTML5_%2F_CSS3-2B2B2B?style=flat-square)
 
-**02 · Framework & Library**
+**Framework & Library**
 <br>
 ![Laravel 12](https://img.shields.io/badge/Laravel_12-F7B801?style=flat-square) ![CodeIgniter 4](https://img.shields.io/badge/CodeIgniter_4-C97B3D?style=flat-square) ![Flutter](https://img.shields.io/badge/Flutter-2B2B2B?style=flat-square) ![React](https://img.shields.io/badge/React-F7B801?style=flat-square) ![Bootstrap](https://img.shields.io/badge/Bootstrap-C97B3D?style=flat-square)
 
-**03 · Database & Platform**
+**Database & Platform**
 <br>
-![MySQL](https://img.shields.io/badge/MySQL-2B2B2B?style=flat-square) ![Firebase](https://img.shields.io/badge/Firebase-F7B801?style=flat-square) ![Supabase](https://img.shields.io/badge/Supabase-C97B3D?style=flat-square) ![Vercel](https://img.shields.io/badge/Vercel-2B2B2B?style=flat-square) ![Google APIs](https://img.shields.io/badge/Google_APIs-F7B801?style=flat-square) ![Arduino (IoT)](https://img.shields.io/badge/Arduino_(IoT)-C97B3D?style=flat-square)
+![MySQL](https://img.shields.io/badge/MySQL-2B2B2B?style=flat-square) ![Firebase](https://img.shields.io/badge/Firebase-F7B801?style=flat-square) ![Supabase](https://img.shields.io/badge/Supabase-C97B3D?style=flat-square) ![Vercel](https://img.shields.io/badge/Vercel-2B2B2B?style=flat-square) ![Google APIs](https://img.shields.io/badge/Google_APIs-F7B801?style=flat-square) ![Arduino (IoT)](https://img.shields.io/badge/Arduino_%28IoT%29-C97B3D?style=flat-square)
 
-**04 · Tools & Version Control**
+**Tools & Version Control**
 <br>
-![Git & GitHub](https://img.shields.io/badge/Git_&_GitHub-2B2B2B?style=flat-square) ![Visual Studio Code](https://img.shields.io/badge/Visual_Studio_Code-F7B801?style=flat-square) ![Android Studio](https://img.shields.io/badge/Android_Studio-C97B3D?style=flat-square) ![Windows](https://img.shields.io/badge/Windows-2B2B2B?style=flat-square) ![Linux Mint (dasar)](https://img.shields.io/badge/Linux_Mint_(dasar)-F7B801?style=flat-square)
+![Git & GitHub](https://img.shields.io/badge/Git_%26_GitHub-2B2B2B?style=flat-square) ![Visual Studio Code](https://img.shields.io/badge/Visual_Studio_Code-F7B801?style=flat-square) ![Android Studio](https://img.shields.io/badge/Android_Studio-C97B3D?style=flat-square) ![Windows](https://img.shields.io/badge/Windows-2B2B2B?style=flat-square) ![Linux Mint (dasar)](https://img.shields.io/badge/Linux_Mint_%28dasar%29-F7B801?style=flat-square)
 
-**05 · Desain & Multimedia**
+**Desain & Multimedia**
 <br>
 ![UI/UX Design](https://img.shields.io/badge/UI%2FUX_Design-C97B3D?style=flat-square) ![Figma](https://img.shields.io/badge/Figma-2B2B2B?style=flat-square) ![Canva](https://img.shields.io/badge/Canva-F7B801?style=flat-square) ![CapCut](https://img.shields.io/badge/CapCut-C97B3D?style=flat-square) ![GIMP](https://img.shields.io/badge/GIMP-2B2B2B?style=flat-square) ![OBS Studio](https://img.shields.io/badge/OBS_Studio-F7B801?style=flat-square)
 
-**06 · Bahasa Asing**
+**Bahasa Asing**
 <br>
-![Bahasa Inggris (dasar)](https://img.shields.io/badge/Bahasa_Inggris_(dasar)-C97B3D?style=flat-square) ![Bahasa Jepang (dasar)](https://img.shields.io/badge/Bahasa_Jepang_(dasar)-2B2B2B?style=flat-square)
+![Bahasa Inggris (dasar)](https://img.shields.io/badge/Bahasa_Inggris_%28dasar%29-C97B3D?style=flat-square) ![Bahasa Jepang (dasar)](https://img.shields.io/badge/Bahasa_Jepang_%28dasar%29-2B2B2B?style=flat-square)
 
 **Soft Skills**
 <br>
@@ -60,37 +59,36 @@ Developer muda dari Indonesia yang lagi menempuh jurusan RPL/PPLG. Terbiasa memb
 
 | Proyek | Stack | Deskripsi Singkat |
 |---|---|---|
-| 🧾 **Digital Financing System** | Laravel | Sistem pembiayaan digital dengan RBAC & dashboard analisis real-time. |
-| 🧮 **MathNesia** | Laravel 12 | Platform belajar matematika interaktif — XP, level, leaderboard, daily streak. |
-| ☕ **Cafe ESEMKA** | Flutter | Aplikasi manajemen & pemesanan kafe — meja, transaksi, laporan penjualan. |
-| 🤖 **Sistem Keuangan Cerdas** \`on progress\` | Laravel + AI | Catat transaksi cukup 1 kalimat, AI yang mengelompokkan kategorinya. |
+| 🧾 **Digital Financing System** | Laravel | Sistem pembiayaan digital dengan RBAC dan dashboard analisis real-time. |
+| 🧮 **MathNesia** | Laravel 12 | Platform belajar matematika interaktif: XP, level, leaderboard, dan daily streak. |
+| ☕ **Cafe ESEMKA** | Flutter | Aplikasi manajemen dan pemesanan kafe: meja, transaksi, dan laporan penjualan. |
+| 🤖 **Sistem Keuangan Cerdas** *(sedang dikembangkan)* | Laravel + AI | Catat transaksi cukup dengan satu kalimat, AI yang mengelompokkan kategorinya. [Coba demo](https://buku-manajemen-keuangan.vercel.app/) |
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=slice&height=6&color=2B2B2B" />
 
 ## 💻 GitHub & Musik
 
-![Repos](https://img.shields.io/badge/📦_23_REPOS-2B2B2B?style=for-the-badge&labelColor=F7B801&color=2B2B2B)
 ![Followers](https://img.shields.io/github/followers/nurfatih62?style=for-the-badge&label=FOLLOWERS&labelColor=2B2B2B&color=F7B801)
 
 <table>
 <tr>
 <td valign="top">
-<img src="https://raw.githubusercontent.com/nurfatih62/nurfatih62/languages-output/languages.svg?locale=en&layout=compact&card_width=320&langs_count=5&bg_color=2B2B2B&title_color=F7B801&text_color=F5E6C8&hide_border=true" alt="languages graph" />
+<img src="https://raw.githubusercontent.com/nurfatih62/nurfatih62/languages-output/languages.svg?locale=en&layout=compact&card_width=320&langs_count=5&bg_color=2B2B2B&title_color=F7B801&text_color=F5E6C8&hide_border=true" alt="Grafik bahasa pemrograman yang paling sering dipakai di GitHub" />
 </td>
 <td valign="top">
 <a href="https://open.spotify.com/user/3142o22uk35mfsai4hrl7bjkjsrm">
-  <img src="https://spotify-recently-played-readme.vercel.app/api?user=3142o22uk35mfsai4hrl7bjkjsrm&count=3&bg_color=2B2B2B" alt="Spotify Recently Played" />
+  <img src="https://spotify-recently-played-readme.vercel.app/api?user=3142o22uk35mfsai4hrl7bjkjsrm&count=3&bg_color=2B2B2B" alt="Lagu yang terakhir didengarkan di Spotify" />
 </a>
 </td>
 </tr>
 </table>
 
-<img src="https://raw.githubusercontent.com/nurfatih62/nurfatih62/snake-output/snake.svg" alt="Snake animation" width="100%" />
+<img src="https://raw.githubusercontent.com/nurfatih62/nurfatih62/snake-output/snake.svg" alt="Animasi ular dari grafik kontribusi GitHub" width="100%" />
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=90&section=footer&color=2B2B2B" />
 
 ✨ <i>"dari mencoba, jadi tahu"</i> ✨
 
-<img src="https://komarev.com/ghpvc/?username=nurfatih62&style=for-the-badge&color=F7B801&label=PROFILE+VIEWS" alt="profile views" />
+<img src="https://komarev.com/ghpvc/?username=nurfatih62&style=for-the-badge&color=F7B801&label=PROFILE+VIEWS" alt="Jumlah kunjungan profil" />
 
 </div>

@@ -12,19 +12,6 @@
 
 <br>
 
-## 🚀 Perkembangan Proyek
-
-<!-- Sesuaikan persentase dan status dengan kondisi terkini -->
-
-| Proyek | Progres | Status |
-|---|---|---|
-| MathNesia | `██████████` 100% | Selesai |
-| Digital Financing System | `██████████` 100% | Selesai |
-| Cafe ESEMKA | `████████░░` 80% | Sedang dikembangkan |
-| Sistem Keuangan Cerdas | `█████░░░░░` 50% | Sedang dikembangkan |
-
-<br>
-
 ## 🧠 Skill
 
 <img src="https://skillicons.dev/icons?i=php,js,python,cpp,java,dart,html,css,laravel,flutter,react,bootstrap,mysql,firebase,supabase,vercel,git,github,vscode,figma,androidstudio,canva,gimp" alt="Ikon skill: PHP, JavaScript, Python, C++, Java, Dart, HTML, CSS, Laravel, Flutter, React, Bootstrap, MySQL, Firebase, Supabase, Vercel, Git, GitHub, VS Code, Figma, Android Studio, Canva, GIMP" />
